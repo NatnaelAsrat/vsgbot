@@ -1,0 +1,21 @@
+{
+    "GeneralManagerRoleID": "1153858426473042019",
+    "HeadCoachRoleID": "1153858426473042017",
+    "freeAgentRoleID": "1332490638033289298",
+    "ScheduleManagerRoleID": "1153858426569511042",
+    "ScheduleChannelID": "1288737709376012288",
+    "LeaguePersonnelID": "1153858426519179422",
+    "StreamerRoleID": "1332490310021939220", 
+    "RefereeRoleID": "1332490325591199785",
+    "TransactionsChannel": "1153858428041711651",
+    "RegisterChannelID": "1332854178904539136",
+    "leagueMembershipRoleID": "1331039736306995200",
+    "BotDeveloper": "1153858426519179422",
+    "BotAllAccess": "1332831308207886366",
+    "SuspensionsChannelID": "1153858427223806026",
+    "SuspendedRoleID": "1153858426519179420",
+    "LogChannelID": "1332802765549994024",
+    "DemandsChannelID": "1153858428041711652",
+    "JurisdictionID": "1153858426569511038",
+    "HeadJurisdictionID": "1153858426586279956"
+}
